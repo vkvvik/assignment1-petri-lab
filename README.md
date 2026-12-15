@@ -35,4 +35,4 @@ I changed it like `generation + 1`, which does not change the parent.
 
 
 ## 5. AI use
-I used Claude to understand Java topics and find bugs.
+I used Claude to understand Java topics, find bugs and make the class diagram.
